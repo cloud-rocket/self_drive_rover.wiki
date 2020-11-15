@@ -16,11 +16,12 @@ Welcome to the donkeycar wiki!
 
 ## Simulator
 
-* https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
+* Unity based Microsoft simulator - https://microsoft.github.io/AirSim/
 * https://flyyufelix.github.io/2018/09/11/donkey-rl-simulation.html
 
 ## Customizations
 
+* Sim with RC controller - https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
 * Follow me - https://medium.com/@jleibund/the-odyssey-building-an-autonomous-follow-me-rover-b9a14f6bf107
 * ROS based - https://medium.com/renault-digital/my-lilliputian-diy-robocars-a-stay-at-home-side-project-6e274a20fab
 * with MQTT - https://pythonawesome.com/control-steering-and-throttle-of-a-r-c-car-via-mqtt-with-raspberry-pi-3b/
