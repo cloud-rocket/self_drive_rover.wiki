@@ -1,0 +1,64 @@
+Welcome to the donkeycar wiki!
+
+# Cool materials around the web
+
+## Strategy
+
+* https://www.donkeycar.com/updates
+
+## Data analysis
+
+* https://medium.com/@jasonwu_49390/donkey-car-project-part-2-data-analysis-e9c5ef947c2f
+
+## Code analysis
+
+* https://robocaresslingen.github.io/BookDownDocu/donkeyCarSoftwareAnalysis.html
+
+## Simulator
+
+* https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
+* https://flyyufelix.github.io/2018/09/11/donkey-rl-simulation.html
+
+## Customizations
+
+* Follow me - https://medium.com/@jleibund/the-odyssey-building-an-autonomous-follow-me-rover-b9a14f6bf107
+* ROS based - https://medium.com/renault-digital/my-lilliputian-diy-robocars-a-stay-at-home-side-project-6e274a20fab
+* with MQTT - https://pythonawesome.com/control-steering-and-throttle-of-a-r-c-car-via-mqtt-with-raspberry-pi-3b/
+* With ArduPilot - https://diydrones.com/profiles/blogs/adaptation-of-a-ardupilot-rover-to-an-autonomous-donkeycar
+
+## 3rd party integrations
+
+* Mapbox Locate - https://locate.mapbox.com/donkeycar-race
+
+## Events
+
+* https://diyrobocars.com/local-meetup-groups/
+
+## Other self-driving projects
+
+* https://mushr.io/
+* http://www.barc-project.com/about-1
+* https://github.com/intel-isl/OpenBot
+* https://weeklyrobotics.com/awesome-wr
+
+## Other frameworks
+
+* https://www.ros.org/
+
+## Different training environments
+
+* https://www.youtube.com/watch?v=68v_iV-v4yM&feature=youtu.be
+* https://www.youtube.com/watch?v=P9wXApl3hus
+
+## RC Extensions
+
+* https://hackaday.com/2018/07/24/simple-rc-to-usb-interface/
+* Adding RC remote
+
+## Control Center projects
+
+* https://github.com/nasa/openmct
+
+## Training References
+
+* https://uwesterr.github.io/MlFastAiBlog/donkeycar/colab/2020/03/01/TrainDonkeyCar.html
