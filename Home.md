@@ -65,3 +65,4 @@ Welcome to the donkeycar wiki!
 
 * https://uwesterr.github.io/MlFastAiBlog/donkeycar/colab/2020/03/01/TrainDonkeyCar.html
 * https://medium.com/@jasonwu_49390/donkey-car-part-3-neural-net-1f9b7ea939c
+* Reinforcement learning - https://towardsdatascience.com/learning-to-drive-smoothly-in-minutes-450a7cdb35f4
