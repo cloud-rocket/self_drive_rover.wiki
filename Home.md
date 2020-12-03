@@ -20,6 +20,10 @@ Welcome to the donkeycar wiki!
 * https://flyyufelix.github.io/2018/09/11/donkey-rl-simulation.html
 * Unity + behavior training - https://github.com/tawnkramer/sdsandbox
 
+### Interesting environments
+
+* https://assetstore.unity.com/packages/3d/environments/urban/suburb-neighborhood-house-pack-modular-72712
+
 ## Customizations
 
 * Sim with RC controller - https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
