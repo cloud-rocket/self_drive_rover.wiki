@@ -73,3 +73,4 @@ Welcome to the donkeycar wiki!
 * https://medium.com/@jasonwu_49390/donkey-car-part-3-neural-net-1f9b7ea939c
 * Reinforcement learning - https://towardsdatascience.com/learning-to-drive-smoothly-in-minutes-450a7cdb35f4
 * Resnet , TensorRT - https://rahulrav.com/blog/tensorrt_nano.html
+* https://ori.codes/artificial-intelligence/custom-architecture/
