@@ -22,9 +22,12 @@ Welcome to the donkeycar wiki!
 * F1 - https://github.com/robotics-masters/sim-donkeycar-f1
 * Blender + Python - https://becominghuman.ai/autonomous-racing-robot-with-an-arduino-a-raspberry-pi-and-a-pi-camera-3e72819e1e63
 
+
+
 ### Interesting environments
 
 * https://assetstore.unity.com/packages/3d/environments/urban/suburb-neighborhood-house-pack-modular-72712
+* https://www.cgtrader.com/free-3d-models/street
 
 ## Customizations
 
