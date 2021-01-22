@@ -28,6 +28,7 @@ Welcome to the donkeycar wiki!
 
 * https://assetstore.unity.com/packages/3d/environments/urban/suburb-neighborhood-house-pack-modular-72712
 * https://www.cgtrader.com/free-3d-models/street
+* https://www.cgtrader.com/3d-models/exterior/cityscape/city-town-2
 
 ## Customizations
 
