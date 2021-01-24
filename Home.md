@@ -62,6 +62,7 @@ Welcome to the donkeycar wiki!
 
 * https://www.youtube.com/watch?v=68v_iV-v4yM&feature=youtu.be
 * https://www.youtube.com/watch?v=P9wXApl3hus
+* https://www.youtube.com/watch?v=n0RhimFSIDw
 
 ## RC Extensions
 
