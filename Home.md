@@ -87,3 +87,7 @@ Welcome to the donkeycar wiki!
 ### Reinforcement learning
 
 * Stable baselines and RL - https://stable-baselines.readthedocs.io/en/master/guide/rl_tips.html
+
+### Tips
+
+* https://robocaresslingen.github.io/BookDownDocu/donkeyCar.html#train-neural-network
