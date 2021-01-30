@@ -91,3 +91,4 @@ Welcome to the donkeycar wiki!
 ### Tips
 
 * https://robocaresslingen.github.io/BookDownDocu/donkeyCar.html#train-neural-network
+* Optimizing TensorFlow for GPU - https://www.aime.info/en/blog/deep-learning-gpu-benchmarks-2019/
