@@ -10,3 +10,7 @@ RC Papers
 Models
 
 * https://github.com/dusty-nv/jetson-inference/blob/master/docs/segnet-camera-2.md
+* Multi domain segmentation
+    * Video - https://www.youtube.com/watch?v=PzBK6K5gyyo
+    * Paper - http://vladlen.info/papers/MSeg.pdf
+    * Code - https://github.com/mseg-dataset
