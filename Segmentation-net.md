@@ -19,3 +19,7 @@ Models
 * PointSeg - https://www.arxiv-vanity.com/papers/1807.06288/
     * Code - https://github.com/ywangeq/PointSeg
     
+
+Road datasets
+
+* http://www.cvlibs.net/datasets/kitti/eval_road.php
