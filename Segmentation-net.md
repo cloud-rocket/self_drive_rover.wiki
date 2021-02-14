@@ -20,6 +20,7 @@ Models
 * PointSeg - https://www.arxiv-vanity.com/papers/1807.06288/
     * Code - https://github.com/ywangeq/PointSeg
     
+* Cam2BEV - https://github.com/ika-rwth-aachen/Cam2BEV
 
 Road datasets
 
