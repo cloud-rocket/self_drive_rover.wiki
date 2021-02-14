@@ -6,6 +6,7 @@ References:
 RC Papers
 
 * Segnet with Bird Eye View - https://dspace.cvut.cz/bitstream/handle/10467/87871/F3-DP-2020-Bahnik-Michal-Semantic%20Surface%20Segmentation%20for%20RC%20car%20model.pdf?sequence=-1&isAllowed=y
+* https://github.com/ikrets/rosdonkey
 
 Models
 
