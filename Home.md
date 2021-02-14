@@ -21,7 +21,7 @@ Welcome to the donkeycar wiki!
 * Unity + behavior training - https://github.com/tawnkramer/sdsandbox
 * F1 - https://github.com/robotics-masters/sim-donkeycar-f1
 * Blender + Python - https://becominghuman.ai/autonomous-racing-robot-with-an-arduino-a-raspberry-pi-and-a-pi-camera-3e72819e1e63
-
+* Carla - https://carla.org/
 
 
 ### Interesting environments
