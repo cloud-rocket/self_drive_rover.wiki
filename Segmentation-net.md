@@ -14,3 +14,6 @@ Models
     * Video - https://www.youtube.com/watch?v=PzBK6K5gyyo
     * Paper - http://vladlen.info/papers/MSeg.pdf
     * Code - https://github.com/mseg-dataset
+* PointSeg - https://www.arxiv-vanity.com/papers/1807.06288/
+    * Code - https://github.com/ywangeq/PointSeg
+    
