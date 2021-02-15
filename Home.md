@@ -22,6 +22,7 @@ Welcome to the donkeycar wiki!
 * F1 - https://github.com/robotics-masters/sim-donkeycar-f1
 * Blender + Python - https://becominghuman.ai/autonomous-racing-robot-with-an-arduino-a-raspberry-pi-and-a-pi-camera-3e72819e1e63
 * Carla - https://carla.org/
+   * https://ml4ad.github.io/
 * https://www.mscsoftware.com/product/virtual-test-drive
 
 
