@@ -23,6 +23,7 @@ Welcome to the donkeycar wiki!
 * Blender + Python - https://becominghuman.ai/autonomous-racing-robot-with-an-arduino-a-raspberry-pi-and-a-pi-camera-3e72819e1e63
 * Carla - https://carla.org/
    * https://ml4ad.github.io/
+   * birds eye view - https://github.com/deepsense-ai/carla-birdeye-view
 * https://www.mscsoftware.com/product/virtual-test-drive
 
 
